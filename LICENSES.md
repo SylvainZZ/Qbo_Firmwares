@@ -1,6 +1,12 @@
 # Licence et provenance / License and provenance
 
-Review date: 2026-12-19. Status: pending; no source release.
+Review date: 2026-12-19. Status: original contributions licensed; historical redistribution review pending; no source release.
+
+## Licence des contributions originales / License of original contributions
+
+On 2026-12-19, the project owner (SylvainZZ) confirmed that his firmware modifications were developed by him with AI assistance, and explicitly selected BSD-3-Clause for his original contributions. This grant applies only to material for which he holds the necessary rights. It does not relicense historical OpenQbo code or files of uncertain provenance. Original copyright and license notices must be retained. The copyright year below records this licensing declaration; it does not establish the creation year of all earlier contributions.
+
+The full license text is reproduced at the end of this document. SPDX identifier: `BSD-3-Clause`.
 
 ## Historical source
 
@@ -26,11 +32,25 @@ Evidence for files without explicit license: [QBoard2 ArduBot.cpp](https://githu
 
 ## Release prerequisites
 
-- Identify third-party contributions and their applicable terms.
+- The owner confirms that his modifications are his own; verify the separate provenance of the LCD graphics and historical third-party files.
 - Clarify redistribution rights for upstream files without notices; a public upstream repository alone is not evidence of a general open-source license.
 - Identify provenance of LCD graphics and verify external dependency licenses before bundling any dependencies.
 - Restore historical notices for QBoard1 without functional edits; preserve the original archives and document the changes.
-- Confirm the license chosen for original new contributions with their authors.
+- Completed: original contributions licensed BSD-3-Clause by the project owner.
 - Do not claim a global license until these checks are resolved.
 
 QBoard3 firmware and legacy programming tools are excluded. No firmware source, binaries, or third-party dependency archives are published at this stage.
+
+## BSD-3-Clause — original contributions of SylvainZZ only
+
+Copyright (c) 2026 SylvainZZ
+
+Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer.
+
+2. Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution.
+
+3. Neither the name of the copyright holder nor the names of its contributors may be used to endorse or promote products derived from this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
